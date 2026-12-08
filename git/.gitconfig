@@ -1,0 +1,41 @@
+[user]
+	; name = Valentin Gregoire
+	; email = valentin.gregoire@basf.com
+	name = Valentin Grégoire
+	email = valentin.gregoire@gmail.com
+	; signingkey = /home/valentin/.ssh/ValentG2.pub
+	signingkey = /home/valentin/.ssh/valentingregoire_github
+[http]
+	; sslCAInfo = /usr/share/ca-certificates/extra/BASF_IT_Services_-_Root__CA_2023.crt
+	sslCAInfo = /etc/pki/tls/cert.pem
+	sslVerify = false
+[core]
+	autocrlf = input
+	editor = nvim
+[pull]
+	ff = only
+[init]
+	defaultBranch = main
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+[commit]
+	gpgsign = true
+[diff]
+	tool = nvimdiff
+[difftool "nvimdiff"]
+	cmd = nvim -c DiffviewOpen
+[merge]
+	tool = nvimdiff
+[mergetool "nvimdiff"]
+	cmd = nvim -c DiffviewOpen
+[includeIf "gitdir:~/workspaces/ghe/"]
+  path = ~/github-enterprise.gitconfig
+[includeIf "gitdir:~/workspaces/ghe/basf-global"]
+  path = ~/github-enterprise.gitconfig
+[includeIf "gitdir:~/workspaces/appstore/"]
+  path = ~/gitlab.gitconfig
+[gpg]
+	format = ssh

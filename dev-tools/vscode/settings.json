@@ -1,0 +1,100 @@
+{
+    "editor.fontFamily": "SpaceMono Nerd Font Mono",
+    "editor.lineHeight": 1.4,
+    "workbench.iconTheme": "material-icon-theme",
+    "window.menuBarVisibility": "toggle",
+    "terminal.integrated.defaultProfile.linux": "zsh",
+    "files.autoSave": "afterDelay",
+    "terminal.external.linuxExec": "wezterm",
+    "editor.fontLigatures": true,
+    // apc
+    "apc.font.family": "Comfortaa",
+    // vim
+    // "vim.easymotion": true,
+    // "vim.incsearch": true,
+    // "vim.useSystemClipboard": true,
+    // "vim.useCtrlKeys": true,
+    // "vim.hlsearch": true,
+    // "vim.normalModeKeyBindingsNonRecursive": [
+    //     {
+    //         "before": [
+    //             "<leader>"
+    //         ],
+    //         "commands": [
+    //             "whichkey.show"
+    //         ]
+    //     },
+    //     {
+    //         "before": [
+    //             "<leader>",
+    //             "/"
+    //         ],
+    //         "commands": [
+    //             "editor.action.commentLine"
+    //         ],
+    //         "when": "editorTextFocus && !editorReadonly"
+    //     }
+    // ],
+    // "vim.visualModeKeyBindings": [
+    //     {
+    //         "before": [
+    //             "<leader>"
+    //         ],
+    //         "commands": [
+    //             "whichkey.show"
+    //         ],
+    //     },
+    //     {
+    //         "before": [
+    //             "<leader>",
+    //             "/"
+    //         ],
+    //         "commands": [
+    //             "editor.action.commentLine"
+    //         ],
+    //         "when": "editorTextFocus && !editorReadonly"
+    //     }
+    // ],
+    // "vim.leader": "<space>",
+    // "vim.handleKeys": {
+    //     "<C-a>": false,
+    //     "<C-f>": false,
+    //     "<C-w": false,
+    //     "<C-p>": false,
+    // },
+    // To improve performance
+    // "extensions.experimental.affinity": {
+    //     "vscodevim.vim": 1,
+    //     "asvetliakov.vscode-neovim": 1
+    // },
+    "explorer.confirmDelete": false,
+    "workbench.editor.wrapTabs": true,
+    "[python]": {
+        "editor.defaultFormatter": "charliermarsh.ruff"
+    },
+    "workbench.preferredDarkColorTheme": "Atom One Dark",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "editor.formatOnSave": true,
+    "editor.codeLensFontFamily": "Victor Mono",
+    "editor.inlineSuggest.fontFamily": "",
+    "debug.console.fontFamily": "",
+    "scm.inputFontSize": 14,
+    "window.newWindowProfile": "Default",
+    "terminal.explorerKind": "external",
+    "terminal.integrated.fontLigatures.enabled": true,
+    "terminal.integrated.lineHeight": 1.0,
+    "editor.fontSize": 15,
+    "terminal.integrated.fontSize": 13,
+    "diffEditor.hideUnchangedRegions.enabled": true,
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+    "vscode-neovim.logOutputToConsole": true,
+    "workbench.colorTheme": "One Dark Pro Flat",
+    "vscode-neovim.neovimInitVimPaths.linux": "/home/valentin/.config/nvim/init.lua",
+    "vscode-neovim.neovimExecutablePaths.linux": "/usr/bin/nvim",
+    "vscode-neovim.compositeKeys": {},
+    "git.blame.editorDecoration.enabled": false,
+    "git.blame.statusBarItem.enabled": true,
+    "editor.minimap.enabled": false,
+}

@@ -1,0 +1,14 @@
+[/]
+enable-smart-window-border-radius=false
+enable-window-border=true
+focus-window-down=['<Control><Super>j']
+focus-window-left=['<Control><Super>h']
+focus-window-right=['<Control><Super>l']
+focus-window-up=['<Control><Super>k']
+inner-gaps=uint32 14
+outer-gaps=uint32 14
+quarter-tiling-threshold=uint32 20
+selected-layouts=[['657667'], ['657667'], ['657667'], ['657667']]
+show-indicator=false
+window-border-color='rgb(156,207,216)'
+window-border-width=uint32 2

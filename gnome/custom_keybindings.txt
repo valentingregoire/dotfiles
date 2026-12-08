@@ -1,0 +1,14 @@
+[custom0]
+binding='<Shift><Control>Escape'
+command='flatpak run net.nokyan.Resources'
+name='System Monitor'
+
+[custom1]
+binding='<Control><Alt>t'
+command='wezterm start --always-new-process'
+name='Terminal'
+
+[custom2]
+binding='<Control><Alt>n'
+command='wezterm start --always-new-process --workspace "  Notes" --cwd /home/valentin/workspaces/github/Notes -- nvim .'
+name='Notes'

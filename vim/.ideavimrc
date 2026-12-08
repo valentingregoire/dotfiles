@@ -1,0 +1,92 @@
+""" Custom settings -------------------------
+set clipboard+=unnamedplus
+set hlsearch
+set ignorecase
+set incsearch
+set number relativenumber
+set number
+set visualbell
+set highlightedyank
+set quickscope
+
+
+""" Map leader to space ---------------------
+let mapleader=" "
+
+""" Plugins  --------------------------------
+" set surround
+" set multiple-cursors
+" set commentary
+" set argtextobj
+" set easymotion
+" set textobj-entire
+set which-key
+set notimeout
+set ReplaceWithRegister
+
+""" custom plugins
+set NERDTree
+let g:NERDTreeMapActiveNode='l'
+let g:NERDTreeMapJumpParent='h'
+
+set ideajoin
+
+""" Plugin settings -------------------------
+let g:argtextobj_pairs="[:],(:),<:>"
+
+""" Common settings -------------------------
+set showmode
+set so=5
+set incsearch
+set nu
+
+""" Idea specific settings ------------------
+set ideajoin
+set ideastatusicon=gray
+set idearefactormode=keep
+
+""" Mappings --------------------------------
+" editor
+"map <leader>f <Plug>(easymotion-s)
+"map <leader>e <Plug>(easymotion-f)
+
+" map <leader>7 <Action>(StepInto)
+" map <leader>8 <Action>(StepOver)
+" map <leader>9 <Action>(Resume)
+map <leader>r <Action>(RenameElement)
+map <leader>z <Action>(ToggleDistractionFreeMode)
+map <leader>n :noh<CR>
+map <leader>ft <Action>(FindInPath) "  Find"
+map gr <Action>(ShowUsages)
+map <leader>ko <Action>(ActivateStructureToolWindow)
+" map <leader>o <Action>(FileStructurePopup)
+" map <C-h> <Action>(VimWindowLeft)
+" map <C-j> <Action>(VimWindowDown)
+" map <C-k> <Action>(VimWindowUp)
+" map <C-l> <Action>(VimWindowRight)
+map <C-h> <C-w>h<CR>
+map <C-j> <C-w>j<CR>
+map <C-k> <C-w>k<CR>
+map <C-l> <C-w>l<CR>
+map <C-\> <Action>(ActivateTerminalToolWindow)
+map <leader>e <Action>(ActivateProjectToolWindow)
+map <leader>/ <Action>(CommentByLineComment)
+
+map <leader>p <Action>(SelectInProjectView)
+map <leader>a <Action>(Annotate)
+map <leader>h <Action>(Vcs.ShowTabbedFileHistory)
+map <S-Space> <Action>(GotoNextError)
+
+" debug
+map <leader>ds <Action>(Run)
+map <leader>dc <Action>(Debug)
+map <leader>dt <Action>(Stop)
+map <leader>db <Action>(ToggleLineBreakpoint)
+map <leader>du <Action>(EvaluateExpression)
+
+" code
+map <leader>lf <Action>(ReformatCode)
+
+" GIT
+map <leader>gh <Action>(Vcs.ShowTabbedFileHistory)
+

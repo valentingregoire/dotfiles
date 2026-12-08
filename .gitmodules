@@ -1,0 +1,3 @@
+[submodule "dotfiles_basf"]
+	path = dotfiles_basf
+	url = git@ghe:ValentG2_basf/dotfiles_basf

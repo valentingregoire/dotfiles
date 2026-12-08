@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# grabs all install.sh scripts and runs them
+
+find . -maxdepth 2 -name install.sh |
+    while read installer
+    do
+        module="$(basename "$(dirname "${installer}")")"
+        echo "Installing ${module}"
+        sh -c "${installer}"
+        echo "Done installing ${module}"
+    done
+
