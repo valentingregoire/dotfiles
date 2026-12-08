@@ -9,7 +9,7 @@ Feel free to fork and alter it to your likings.
 
 ## Installation
 
-First, clone the project into your home directory.  
+First, clone the project into your home directory.
 
 ```bash
 git clone git@github.com:valentingregoire/dotfiles.git
@@ -20,11 +20,6 @@ Finally, just run the `bootstrap` script.
 ```bash
 ./bootstrap
 ```
-
-> [!IMPORTANT]  
-> Note that the submodule `dotfiles_basf` is a submodule specifically for my
-> work related stuff. One could look at it as this is the parent project and the
-> `dotfiles_basf` enherits everything and adds some extra stuff.
 
 ## Explanation
 
